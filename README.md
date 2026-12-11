@@ -2,9 +2,11 @@
 
 Interactive Power BI report on 119 years of Nobel Prizes: categories, gender, age, birth countries and universities.
 
-**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiNDg3NDNmYmMtYTdkNy00M2EyLThmMjctYWNjZmY5ZjU4OTQ1IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
+**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiY2YzMmI0ZWYtMDA0Yy00ZjNjLWJlNjgtOTM3ZmMyNDg3YmE4IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
-![Report](Images/report_screenshot_nobel_prizes.png)
+![Summary page](Images/report_screenshot_nobel_prizes_summary.jpg)
+
+![Details page](Images/report_screenshot_nobel_prizes_details.jpg)
 
 ## Dataset
 Onyx Data – DataDNA Dataset Challenge (April 2022). 923 awards, 1901–2019, one flat CSV.
@@ -20,7 +22,7 @@ The flat file was reshaped into a star schema: one fact table (one row per award
 
 All relationships are one-to-many with single-direction filtering.
 
-![Data model](Images/semantic_model_screenshot_nobel_prizes.png)
+![Data model](Images/semantic_model_screenshot_nobel_prizes.jpg)
 
 ## DAX measures
 ```dax
@@ -34,10 +36,23 @@ Avg Age Of Receiving Nobel Prize =
 AVERAGE ( fact_nobel_prizes[age_when_receiving_nobel_prize] )
 ```
 
+- **Number Of Nobel Prizes:** Counts the awards in the fact table. Each row is one award, so a person who won twice is counted twice.
+- **Distinct Countries:** Counts the distinct birth countries of the recipients, using `born_country_key`.
+- **Avg Age Of Receiving Nobel Prize:** The average age of recipients at the time they received their prize.
+
+All three respond to the report's slicers, so the numbers update as you filter.
+
 ## Report features
+**Summary page**
 - KPIs: number of Nobel Prizes awarded, number of birth countries, average age of recipients at award
-- Prizes by category, gender, year, age, university and birth country
-- Slicers for year, gender and country, plus a reset button
+- Prizes by category, gender, year and recipient age
+- Top 5 birth countries and top 3 universities
+
+**Details page**
+- Table of every winner: name, country of birth, gender, age, prize category and university
+
+**Both pages**
+- Slicers for country of birth, gender and year, plus a reset button
 
 ## Tools
 Power BI Desktop · Power Query · DAX · Power BI Service
