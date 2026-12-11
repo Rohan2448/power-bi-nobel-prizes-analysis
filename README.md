@@ -1,6 +1,6 @@
 # Analysis of Nobel Prizes (1901–2019)
 
-Interactive Power BI report on 119 years of Nobel Prizes: categories, gender, age, birth countries and universities.
+An interactive Power BI report that explores Nobel Prize winners from 1901 to 2019 by prize category, gender, age, country of birth and university.
 
 **[View the live report](https://app.powerbi.com/view?r=eyJrIjoiY2YzMmI0ZWYtMDA0Yy00ZjNjLWJlNjgtOTM3ZmMyNDg3YmE4IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
@@ -37,7 +37,7 @@ AVERAGE ( fact_nobel_prizes[age_when_receiving_nobel_prize] )
 ```
 
 - **Number Of Nobel Prizes:** Counts the awards in the fact table. Each row is one award, so a person who won twice is counted twice.
-- **Distinct Countries:** Counts the distinct birth countries of the recipients, using `born_country_key`.
+- **Distinct Countries:** Counts the distinct birth countries of the recipients, using `born_country_key` from the fact table.
 - **Avg Age Of Receiving Nobel Prize:** The average age of recipients at the time they received their prize.
 
 All three respond to the report's slicers, so the numbers update as you filter.
@@ -49,7 +49,7 @@ All three respond to the report's slicers, so the numbers update as you filter.
 - Top 5 birth countries and top 3 universities
 
 **Details page**
-- Table of every winner: name, country of birth, gender, age, prize category and university
+- Table of details about the Nobel Prize winners such as name, country of birth, gender, age, prize category and university
 
 **Both pages**
 - Slicers for country of birth, gender and year, plus a reset button
