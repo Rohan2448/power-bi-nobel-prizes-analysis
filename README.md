@@ -2,6 +2,16 @@
 
 An interactive Power BI report that explores Nobel Prize winners from 1901 to 2019 by prize category, gender, age, country of birth and university.
 
+## Project overview
+Since 1901, the Nobel Prize has recognised outstanding contributions in physics, chemistry, medicine, literature, peace and economics. This project analyses 923 Nobel Prize awards from 1901 to 2019 to understand who the winners are and where they come from. It answers questions such as:
+
+- Which prize categories have the most winners?
+- How many women have won a Nobel Prize, compared with men?
+- At what age do people usually receive the prize?
+- Which countries were the most winners born in?
+- Which universities are the winners most often associated with?
+- How has the number of prizes awarded each year changed over time?
+
 **[View the live report](https://app.powerbi.com/view?r=eyJrIjoiY2YzMmI0ZWYtMDA0Yy00ZjNjLWJlNjgtOTM3ZmMyNDg3YmE4IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
 
@@ -67,6 +77,13 @@ All three respond to the report's slicers, so the numbers update as you filter.
 
 **Both pages**
 - Slicers for country of birth, gender and year, plus a reset button
+
+## Key insights derived
+- **Gender gap:** Only 54 of the 923 prizes (5.9%) went to women. Representation is improving, though: 24 of those 54 prizes were awarded since 2000.
+- **Age:** The average winner is 59.8 years old when they receive the prize. Ages range from 17 to 97.
+- **Categories:** Medicine (219) and physics (213) have the most winners, while economics has the fewest (84).
+- **Birth countries:** The United States leads by a wide margin with 274 winners, more than twice the United Kingdom's 103, followed by Germany (82), France (56) and Sweden (29).
+- **Universities:** The University of California (32), Harvard (27) and MIT (20) are linked to the most winners.
 
 ## Tools
 Power BI Desktop · Power Query · DAX · Power BI Service
