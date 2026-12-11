@@ -20,6 +20,14 @@ Since 1901, the Nobel Prize has recognised outstanding contributions in physics,
 
 https://github.com/user-attachments/assets/6a2de6bb-3af3-4e52-806a-2169bd31530a
 
+## Key insights derived
+- **Gender gap:** Only 54 of the 923 prizes (5.9%) went to women. Representation is improving, though: 24 of those 54 prizes were awarded since 2000.
+- **Age:** The average winner is 59.8 years old when they receive the prize. Ages range from 17 to 97.
+- **Categories:** Medicine (219) and physics (213) have the most winners, while economics has the fewest (84).
+- **Birth countries:** The United States leads by a wide margin with 274 winners, more than twice the United Kingdom's 103, followed by Germany (82), France (56) and Sweden (29).
+- **Universities:** The University of California (32), Harvard (27) and MIT (20) are linked to the most winners.
+
+## Report pages
 The report has two pages: a summary of the key insights and a detailed table of the Nobel Prize winners.
 
 **Summary page**
@@ -77,13 +85,6 @@ All three respond to the report's slicers, so the numbers update as you filter.
 
 **Both pages**
 - Slicers for country of birth, gender and year, plus a reset button
-
-## Key insights derived
-- **Gender gap:** Only 54 of the 923 prizes (5.9%) went to women. Representation is improving, though: 24 of those 54 prizes were awarded since 2000.
-- **Age:** The average winner is 59.8 years old when they receive the prize. Ages range from 17 to 97.
-- **Categories:** Medicine (219) and physics (213) have the most winners, while economics has the fewest (84).
-- **Birth countries:** The United States leads by a wide margin with 274 winners, more than twice the United Kingdom's 103, followed by Germany (82), France (56) and Sweden (29).
-- **Universities:** The University of California (32), Harvard (27) and MIT (20) are linked to the most winners.
 
 ## Tools
 Power BI Desktop · Power Query · DAX · Power BI Service
