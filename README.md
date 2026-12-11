@@ -4,6 +4,7 @@ An interactive Power BI report that explores Nobel Prize winners from 1901 to 20
 
 **[View the live report](https://app.powerbi.com/view?r=eyJrIjoiY2YzMmI0ZWYtMDA0Yy00ZjNjLWJlNjgtOTM3ZmMyNDg3YmE4IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
+[!TIP]
 **▶️ Play the video for a quick tour of the report**
 
 https://github.com/user-attachments/assets/6a2de6bb-3af3-4e52-806a-2169bd31530a
