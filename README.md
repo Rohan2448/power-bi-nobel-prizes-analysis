@@ -10,6 +10,8 @@ An interactive Power BI report that explores Nobel Prize winners from 1901 to 20
 
 https://github.com/user-attachments/assets/6a2de6bb-3af3-4e52-806a-2169bd31530a
 
+The report has two pages: a summary of the key insights and a detailed table of the Nobel Prize winners.
+
 **Summary page**
 
 ![Summary page](Images/report_screenshot_nobel_prizes_summary.jpg)
