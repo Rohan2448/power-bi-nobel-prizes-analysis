@@ -4,7 +4,11 @@ An interactive Power BI report that explores Nobel Prize winners from 1901 to 20
 
 **[View the live report](https://app.powerbi.com/view?r=eyJrIjoiY2YzMmI0ZWYtMDA0Yy00ZjNjLWJlNjgtOTM3ZmMyNDg3YmE4IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
+**Summary page**
+
 ![Summary page](Images/report_screenshot_nobel_prizes_summary.jpg)
+
+**Details page**
 
 ![Details page](Images/report_screenshot_nobel_prizes_details.jpg)
 
@@ -22,7 +26,9 @@ The flat file was reshaped into a star schema: one fact table (one row per award
 
 All relationships are one-to-many with single-direction filtering.
 
-![Data model](Images/semantic_model_screenshot_nobel_prizes.jpg)
+**Semantic model**
+
+![Semantic model](Images/semantic_model_screenshot_nobel_prizes.jpg)
 
 ## DAX measures
 ```dax
