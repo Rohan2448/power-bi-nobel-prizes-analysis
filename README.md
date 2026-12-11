@@ -4,7 +4,7 @@ Interactive Power BI report on 119 years of Nobel Prizes: categories, gender, ag
 
 **[View the live report](https://app.powerbi.com/view?r=eyJrIjoiNDg3NDNmYmMtYTdkNy00M2EyLThmMjctYWNjZmY5ZjU4OTQ1IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
-![Report](images/Report_Screenshot_-_Nobel_prizes.png)
+![Report](Images/report_screenshot_nobel_prizes.png)
 
 ## Dataset
 Onyx Data – DataDNA Dataset Challenge (April 2022). 923 awards, 1901–2019, one flat CSV.
@@ -20,7 +20,7 @@ The flat file was reshaped into a star schema: one fact table (one row per award
 
 All relationships are one-to-many with single-direction filtering.
 
-![Data model](images/Semantic_Model_Screenshot_-_Nobel_prizes.png)
+![Data model](Images/semantic_model_screenshot_nobel_prizes.png)
 
 ## DAX measures
 ```dax
