@@ -2,6 +2,13 @@
 
 An interactive Power BI report that explores Nobel Prize winners from 1901 to 2019 by prize category, gender, age, country of birth and university.
 
+**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiOTU2NGI4ZmQtNDkwZC00Y2ZlLThjMzktYWE2NGM3YzQxMjdiIiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
+
+> [!TIP]
+> **▶️ Play the video for a quick tour of the report**
+
+[DRAG THE .MP4 HERE WHEN EDITING ON GITHUB]
+
 ## Project overview
 Since 1901, the Nobel Prize has recognised outstanding contributions in physics, chemistry, medicine, literature, peace and economics. This project analyses 923 Nobel Prize awards from 1901 to 2019 to understand who the winners are and where they come from. It answers questions such as:
 
@@ -11,14 +18,6 @@ Since 1901, the Nobel Prize has recognised outstanding contributions in physics,
 - Which countries were the most winners born in?
 - Which universities are the winners most often associated with?
 - How has the number of prizes awarded each year changed over time?
-
-**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiY2YzMmI0ZWYtMDA0Yy00ZjNjLWJlNjgtOTM3ZmMyNDg3YmE4IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
-
-
-> [!TIP]
-> **▶️ Play the video for a quick tour of the report**
-
-https://github.com/user-attachments/assets/6a2de6bb-3af3-4e52-806a-2169bd31530a
 
 ## Key insights derived
 - **Gender gap:** Only 54 of the 923 prizes (5.9%) went to women. Representation is improving, though: 24 of those 54 prizes were awarded since 2000.
@@ -39,10 +38,10 @@ The report has two pages: a summary of the key insights and a detailed table of 
 ![Details page](Images/report_screenshot_nobel_prizes_details.jpg)
 
 ## Dataset
-Onyx Data – DataDNA Dataset Challenge (April 2022). 923 awards, 1901–2019, one flat CSV.
+Onyx Data – DataDNA Dataset Challenge (April 2022). 923 awards, 1901–2019, one flat CSV. A separate country code lookup (`Country_Code.xlsx`) was added to turn the two-letter country codes for birth and death into full country names.
 
 ## Data model
-The flat file was reshaped into a star schema: one fact table (one row per award) and four dimensions (recipient, category, university, country).
+The flat file was reshaped into a star schema. The fact table has one row per award.
 
 - `fact_nobel_prizes`
 - `dim_nobel_prize_recipients`
@@ -57,22 +56,23 @@ All relationships are one-to-many with single-direction filtering.
 ![Semantic model](Images/semantic_model_screenshot_nobel_prizes.jpg)
 
 ## DAX measures
+**Number Of Nobel Prizes:** Counts the awards, based on the current filters. Each row is one award, so a person who won twice is counted twice.
 ```dax
 Number Of Nobel Prizes =
 COUNT ( fact_nobel_prizes[nobel_prize_key] )
+```
 
+**Distinct Countries:** Counts the distinct birth countries of the recipients, using `born_country_key` from the fact table, based on the current filters.
+```dax
 Distinct Countries =
 DISTINCTCOUNT ( fact_nobel_prizes[born_country_key] )
+```
 
+**Avg Age Of Receiving Nobel Prize:** The average age of recipients at the time they received their prize, based on the current filters.
+```dax
 Avg Age Of Receiving Nobel Prize =
 AVERAGE ( fact_nobel_prizes[age_when_receiving_nobel_prize] )
 ```
-
-- **Number Of Nobel Prizes:** Counts the awards in the fact table. Each row is one award, so a person who won twice is counted twice.
-- **Distinct Countries:** Counts the distinct birth countries of the recipients, using `born_country_key` from the fact table.
-- **Avg Age Of Receiving Nobel Prize:** The average age of recipients at the time they received their prize.
-
-All three respond to the report's slicers, so the numbers update as you filter.
 
 ## Report features
 **Summary page**
