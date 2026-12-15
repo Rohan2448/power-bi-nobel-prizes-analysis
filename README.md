@@ -13,7 +13,7 @@ An interactive Power BI report that explores Nobel Prize winners from 1901 to 20
 Since 1901, the Nobel Prize has recognised outstanding contributions in physics, chemistry, medicine, literature, peace and economics. This project analyses 923 Nobel Prize awards from 1901 to 2019 to understand who the winners are and where they come from. It answers questions such as:
 
 - Which prize categories have the most winners?
-- How many women have won a Nobel Prize, compared with men?
+- How does the number of female winners compare with male winners?
 - At what age do people usually receive the prize?
 - Which countries were the most winners born in?
 - Which universities are the winners most often associated with?
@@ -38,7 +38,7 @@ The report has two pages: a summary of the key insights and a detailed table of 
 ![Details page](Images/report_screenshot_nobel_prizes_details.jpg)
 
 ## Dataset
-Onyx Data – DataDNA Dataset Challenge (April 2022). 923 awards, 1901–2019, one flat CSV. A separate country code lookup (`Country_Code.xlsx`) was added to turn the two-letter country codes for birth and death into full country names.
+Onyx Data – DataDNA Dataset Challenge (April 2022). 923 awards, 1901–2019, one flat CSV. A separate country code lookup (`Country_Code.xlsx`) was added to turn the two-letter country codes into full country names.
 
 ## Data model
 The flat file was reshaped into a star schema. The fact table has one row per award.
