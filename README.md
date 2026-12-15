@@ -7,7 +7,7 @@ An interactive Power BI report that explores Nobel Prize winners from 1901 to 20
 > [!TIP]
 > **▶️ Play the video for a quick tour of the report**
 
-[DRAG THE .MP4 HERE WHEN EDITING ON GITHUB]
+https://github.com/user-attachments/assets/e5174c7f-b5b1-4123-8cec-d401fe9b172d
 
 ## Project overview
 Since 1901, the Nobel Prize has recognised outstanding contributions in physics, chemistry, medicine, literature, peace and economics. This project analyses 923 Nobel Prize awards from 1901 to 2019 to understand who the winners are and where they come from. It answers questions such as:
