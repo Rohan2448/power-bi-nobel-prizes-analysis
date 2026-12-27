@@ -2,7 +2,7 @@
 
 An interactive Power BI report that explores Nobel Prize winners from 1901 to 2019 by prize category, gender, age, country of birth and university.
 
-**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiOWExMGExYWMtNDg1MS00YzJlLWJhYjctYmZiZjFhODhjMzE2IiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
+**[View the live report](https://app.powerbi.com/view?r=eyJrIjoiODI4YzZkMTktN2E0NS00ZDE2LThmMDQtNTI1MjA1ZjYzYmVhIiwidCI6IjkxMWFiMzZiLWVjMGUtNGM5Ny04ZjJlLWVlNWY5NTQ3MzRmMiJ9)**
 
 > [!TIP]
 > **▶️ Play the video for a quick tour of the report**
